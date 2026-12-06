@@ -1272,8 +1272,8 @@
       "key_fingerprint": "sha256:4e6e3fd190e775be1edd33003c3966f6fe5bd6312dfb1ca4d4ecabe7c65c9335",
       "source": {
         "repo": "RGenomicsETL/duckhts",
-        "sha": "accc1dcf96c221d5baa0df3c0f64f3220e81a581",
-        "run_id": "47573347567"
+        "sha": "3e575b6a2a7150695f33dfa3b933ffabe632de0e",
+        "run_id": "47589204932"
       }
     },
     {
