@@ -1223,6 +1223,58 @@
         "sha": "96bb5f34cc818ba5f5bc18491d24120db1213518",
         "run_id": "46155722293"
       }
+    },
+    {
+      "channel": "dev",
+      "extension": "duckhts",
+      "version": "2.1.0",
+      "tag": "dev/duckhts/2.1.0",
+      "duckdb_versions": [
+        "v2.0.0"
+      ],
+      "platforms": {
+        "linux_amd64": {
+          "asset": "duckhts.linux_amd64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "linux_arm64": {
+          "asset": "duckhts.linux_arm64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "osx_arm64": {
+          "asset": "duckhts.osx_arm64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "windows_amd64_mingw": {
+          "asset": "duckhts.windows_amd64_mingw.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_eh": {
+          "asset": "duckhts.wasm_eh.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_mvp": {
+          "asset": "duckhts.wasm_mvp.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_threads": {
+          "asset": "duckhts.wasm_threads.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        }
+      },
+      "key_fingerprint": "sha256:4e6e3fd190e775be1edd33003c3966f6fe5bd6312dfb1ca4d4ecabe7c65c9335",
+      "source": {
+        "repo": "RGenomicsETL/duckhts",
+        "sha": "accc1dcf96c221d5baa0df3c0f64f3220e81a581",
+        "run_id": "47573347567"
+      }
     }
   ]
 }
