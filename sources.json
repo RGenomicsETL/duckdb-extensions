@@ -43,6 +43,13 @@
       "duckdb_versions": "v2.0.0"
     },
     {
+      "repo": "RGenomicsETL/DuckClinVarbitration",
+      "extension": "duckclinvarbitration",
+      "workflow": "MainDistributionPipeline.yml",
+      "branch": "main",
+      "duckdb_versions": "v2.0.0"
+    },
+    {
       "repo": "sounkou-bioinfo/DuckTinyCC",
       "extension": "ducktinycc",
       "workflow": "MainDistributionPipeline.yml",
