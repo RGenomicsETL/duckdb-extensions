@@ -15,8 +15,29 @@
       "duckdb_versions": "v2.0.0"
     },
     {
+      "repo": "RGenomicsETL/ducknng",
+      "extension": "ducknng",
+      "workflow": "MainDistributionPipeline.yml",
+      "branch": "main",
+      "duckdb_versions": "v2.0.0"
+    },
+    {
       "repo": "RGenomicsETL/ducksassy",
       "extension": "ducksassy",
+      "workflow": "MainDistributionPipeline.yml",
+      "branch": "main",
+      "duckdb_versions": "v2.0.0"
+    },
+    {
+      "repo": "RGenomicsETL/duckminibwa",
+      "extension": "duckminibwa",
+      "workflow": "MainDistributionPipeline.yml",
+      "branch": "main",
+      "duckdb_versions": "v2.0.0"
+    },
+    {
+      "repo": "RGenomicsETL/DuckClinSemantics",
+      "extension": "duckclinsemantics",
       "workflow": "MainDistributionPipeline.yml",
       "branch": "main",
       "duckdb_versions": "v2.0.0"
