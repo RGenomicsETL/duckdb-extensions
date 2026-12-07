@@ -1463,6 +1463,58 @@
         "sha": "9793a26ebff9b4d13808a3757da45c190133808b",
         "run_id": "47680282311"
       }
+    },
+    {
+      "channel": "dev",
+      "extension": "duckvep",
+      "version": "782f696",
+      "tag": "dev/duckvep/782f696",
+      "duckdb_versions": [
+        "v2.0.0"
+      ],
+      "platforms": {
+        "linux_amd64": {
+          "asset": "duckvep.linux_amd64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "linux_arm64": {
+          "asset": "duckvep.linux_arm64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "osx_arm64": {
+          "asset": "duckvep.osx_arm64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "windows_amd64_mingw": {
+          "asset": "duckvep.windows_amd64_mingw.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_eh": {
+          "asset": "duckvep.wasm_eh.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_mvp": {
+          "asset": "duckvep.wasm_mvp.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_threads": {
+          "asset": "duckvep.wasm_threads.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        }
+      },
+      "key_fingerprint": "sha256:4e6e3fd190e775be1edd33003c3966f6fe5bd6312dfb1ca4d4ecabe7c65c9335",
+      "source": {
+        "repo": "RGenomicsETL/DuckVEP",
+        "sha": "782f69662641a51ee78a0e825fa246ef2990e072",
+        "run_id": "47680899252"
+      }
     }
   ]
 }
