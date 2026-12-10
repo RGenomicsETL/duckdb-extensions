@@ -1515,6 +1515,58 @@
         "sha": "782f69662641a51ee78a0e825fa246ef2990e072",
         "run_id": "47680899252"
       }
+    },
+    {
+      "channel": "dev",
+      "extension": "duckclinvarbitration",
+      "version": "0.1.1.9000",
+      "tag": "dev/duckclinvarbitration/0.1.1.9000",
+      "duckdb_versions": [
+        "v2.0.0"
+      ],
+      "platforms": {
+        "linux_amd64": {
+          "asset": "duckclinvarbitration.linux_amd64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "linux_arm64": {
+          "asset": "duckclinvarbitration.linux_arm64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "osx_arm64": {
+          "asset": "duckclinvarbitration.osx_arm64.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "windows_amd64_mingw": {
+          "asset": "duckclinvarbitration.windows_amd64_mingw.duckdb_extension.gz",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_eh": {
+          "asset": "duckclinvarbitration.wasm_eh.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_mvp": {
+          "asset": "duckclinvarbitration.wasm_mvp.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        },
+        "wasm_threads": {
+          "asset": "duckclinvarbitration.wasm_threads.duckdb_extension.wasm",
+          "abi": "C_STRUCT",
+          "capi": "v1.5.6"
+        }
+      },
+      "key_fingerprint": "sha256:4e6e3fd190e775be1edd33003c3966f6fe5bd6312dfb1ca4d4ecabe7c65c9335",
+      "source": {
+        "repo": "RGenomicsETL/DuckClinVarbitration",
+        "sha": "df646ca961d1ba3f5d3fca0368074bc6869ee14e",
+        "run_id": "48605027706"
+      }
     }
   ]
 }
